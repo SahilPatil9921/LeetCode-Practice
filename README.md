@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/SahilPatil9921/LeetCode-Practice/tree/master/0904-fruit-into-baskets) |
+| [1732-find-the-highest-altitude](https://github.com/SahilPatil9921/LeetCode-Practice/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
 | ------- |
@@ -13,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/SahilPatil9921/LeetCode-Practice/tree/master/0904-fruit-into-baskets) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/SahilPatil9921/LeetCode-Practice/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
